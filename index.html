@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Escape de Lester</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="icon.png" type="image/png">
+</head>
+<body>
+  <div class="game-container">
+    <h1 class="title">¡Ayuda a Lester a escapar de las ofertas de dinero de Hunga Hunga!</h1>
+    <div class="game-area" id="game-area">
+      <img src="https://i.imgur.com/KipDZ80.png" class="lester" id="lester" />
+      <img src="https://i.imgur.com/rmvCfoO.png" class="hunga" id="hunga" />
+      <div class="countdown" id="countdown"></div>
+    </div>
+    <div class="hud">
+      <p>Puntaje: <span id="score">0</span></p>
+      <p>Dinero esquivado: <span id="cash">$0.00</span></p>
+    </div>
+    <button id="start">Comenzar</button>
+    <button id="restart" style="display:none;">Reiniciar</button>
+    <p class="instructions">Toca o presiona ESPACIO para saltar</p>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
